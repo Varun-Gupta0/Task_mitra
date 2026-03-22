@@ -1,0 +1,26 @@
+[
+  {
+    "id": "r1",
+    "title": "Single room PG — walkable to college",
+    "pricePerMonth": 5500,
+    "location": "Telibandha, Raipur"
+  },
+  {
+    "id": "r2",
+    "title": "Shared PG for students (2 sharing)",
+    "pricePerMonth": 4200,
+    "location": "Civil Lines, Raipur"
+  },
+  {
+    "id": "r3",
+    "title": "1RK with attached bath",
+    "pricePerMonth": 7500,
+    "location": "Shankar Nagar, Raipur"
+  },
+  {
+    "id": "r4",
+    "title": "Women-only PG — meals included",
+    "pricePerMonth": 6800,
+    "location": "Pandri, Raipur"
+  }
+]
